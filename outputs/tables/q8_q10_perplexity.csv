@@ -1,0 +1,4 @@
+Model,Smoothing,Perplexity
+Unigram,MLE,725.90
+Bigram,Add-1 (Laplace),"1,675.76"
+Trigram,Add-1 (Laplace),"11,446.65"

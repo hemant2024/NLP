@@ -1,0 +1,11 @@
+#,Token,Gold_Tag,Pred_Tag,Reason
+1,re-set,VERB,ADP,OOV word — uniform emission → path determined by transitions only
+2,ordinary's,NOUN,ADP,OOV word — uniform emission → path determined by transitions only
+3,extern,NOUN,PRON,OOV word — uniform emission → path determined by transitions only
+4,departments,NOUN,ADP,Sparse count — low emission or transition count
+5,inure,VERB,NOUN,Lexical ambiguity — verb form used as noun; low verb emission
+6,georgia's,NOUN,DET,Sparse count — low emission or transition count
+7,so,ADP,ADV,Sparse count — low emission or transition count
+8,that,ADP,PRON,Sparse count — low emission or transition count
+9,petitions,NOUN,VERB,"Lexical ambiguity — word is both noun and verb (e.g., 'run', 'back')"
+10,registered,VERB,DET,Sparse count — low emission or transition count

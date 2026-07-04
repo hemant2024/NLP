@@ -1,0 +1,21 @@
+Rank,Word,Frequency,POS_Tag,Category,Class
+1,zionists,1,NNS,Noun,Open
+2,zip,1,NN,Noun,Open
+3,zipped,1,VBD,Verb,Open
+4,zipper,1,JJR,Adjective,Open
+5,ziraldo,1,NN,Noun,Open
+6,zlotys,1,NN,Noun,Open
+7,zoe,1,NN,Noun,Open
+8,zombie,1,NN,Noun,Open
+9,zombies,1,NNS,Noun,Open
+10,zoned,1,VBD,Verb,Open
+11,zooey,1,NNP,Proper Noun,Open
+12,zoology,1,NN,Noun,Open
+13,zoomed,1,VBD,Verb,Open
+14,zooming,1,VBG,Verb,Open
+15,zooms,1,NNS,Noun,Open
+16,zoooop,1,CD,Numeral,Open
+17,zorrillas,1,NNS,Noun,Open
+18,zu,1,VBP,Verb,Open
+19,zwei,1,CD,Numeral,Open
+20,"{0,t}",1,NN,Noun,Open
